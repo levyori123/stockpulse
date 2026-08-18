@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StockPulse</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <h1>StockPulse</h1>
+      </div>
+      <div class="status-bar">
+        <span id="updated-text" class="updated-text">Loading&hellip;</span>
+        <button id="refresh-btn" class="btn btn-ghost" title="Refresh now">&#8635;</button>
+      </div>
+    </header>
+
+    <form id="add-form" class="add-form">
+      <input
+        id="ticker-input"
+        type="text"
+        placeholder="Add ticker (e.g. TSLA)"
+        maxlength="10"
+        autocomplete="off"
+      />
+      <button id="add-btn" type="submit" class="btn btn-primary">Add</button>
+    </form>
+
+    <p id="form-error" class="form-error" hidden></p>
+
+    <main id="card-grid" class="card-grid">
+      <!-- Stock cards are rendered here by script.js -->
+    </main>
+
+    <p id="empty-state" class="empty-state" hidden>
+      Your watchlist is empty. Add a ticker above to get started.
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
